@@ -29,46 +29,11 @@ The target is `Irrigation(Y/N)`.
 │   └── Project_datasheet_2019-2020.xlsx
 ├── tests/
 │   └── test_pipeline.py     # Unit tests
-├── models/                  # Generated model artifacts (git-ignored)
+├── models/                  
 ├── requirements.txt
 └── requirements-dev.txt
 ```
 
-## Setup
-
-Requires Python 3.9 or newer.
-
-```bash
-python -m venv .venv
-source .venv/bin/activate        
-pip install -r requirements.txt
-```
-
-## Usage
-
-Train the model, print evaluation metrics, run an example prediction, and save the artifacts:
-
-```bash
-python main.py
-```
-
-Example output:
-
-```
-Model trained successfully
-Accuracy: 0.9666666666666667
-...
-Prediction: 0
-Probability [no irrigation, irrigation]: [9.9965e-01 3.4963e-04]
-Saved model and scaler to models/
-```
-
-## Testing
-
-```bash
-pip install -r requirements-dev.txt
-pytest
-```
 
 ## Dataset
 

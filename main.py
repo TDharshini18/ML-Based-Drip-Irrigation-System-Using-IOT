@@ -15,10 +15,11 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import accuracy_score, classification_report
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
-
 BASE_DIR = Path(__file__).resolve().parent
 DATA_PATH = BASE_DIR / "data" / "Project_datasheet_2019-2020.xlsx"
 MODEL_DIR = BASE_DIR / "models"
+
+
 
 TARGET = "Irrigation(Y/N)"
 FEATURES = ["Soil Moisture", "Soil Temperature", "Temperature", "Humidity"]
