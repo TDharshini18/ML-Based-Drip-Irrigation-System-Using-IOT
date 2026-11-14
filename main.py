@@ -1,10 +1,5 @@
 """
-ML-based drip irrigation: predicts whether a field needs irrigation.
-
-A logistic regression model is trained on sensor readings (soil moisture,
-soil temperature, air temperature and humidity) to predict the
-Irrigation(Y/N) label recorded in the 2019-2020 field datasheet.
-
+ML-based drip irrigation: predicts whether a field needs irrigation based on the environmnetal parameters.
 """
 
 from pathlib import Path
