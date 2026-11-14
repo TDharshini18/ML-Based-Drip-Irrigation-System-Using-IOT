@@ -5,8 +5,6 @@ A logistic regression model is trained on sensor readings (soil moisture,
 soil temperature, air temperature and humidity) to predict the
 Irrigation(Y/N) label recorded in the 2019-2020 field datasheet.
 
-Usage:
-    python main.py
 """
 
 from pathlib import Path

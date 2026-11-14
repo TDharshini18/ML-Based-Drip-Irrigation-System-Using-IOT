@@ -40,7 +40,7 @@ Requires Python 3.9 or newer.
 
 ```bash
 python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
+source .venv/bin/activate        
 pip install -r requirements.txt
 ```
 
@@ -63,22 +63,6 @@ Probability [no irrigation, irrigation]: [9.9965e-01 3.4963e-04]
 Saved model and scaler to models/
 ```
 
-To predict for your own reading from Python:
-
-```python
-import joblib
-import pandas as pd
-
-model = joblib.load("models/irrigation_model.pkl")
-scaler = joblib.load("models/scaler.pkl")
-
-reading = pd.DataFrame(
-    [[120, 24, 33, 45]],  # Soil Moisture, Soil Temperature, Temperature, Humidity
-    columns=["Soil Moisture", "Soil Temperature", "Temperature", "Humidity"],
-)
-print(model.predict(scaler.transform(reading)))
-```
-
 ## Testing
 
 ```bash
@@ -93,7 +77,6 @@ The dataset is `data/Project_datasheet_2019-2020.xlsx`. Columns beyond the first
 ## Notes
 
 - The model is evaluated with a stratified 80/20 train/test split (`random_state=42`).
-- With only 150 records, the reported metrics are indicative rather than conclusive. Class `1` (irrigate) has just 5 test samples.
 
 ## Acknowledgements
 
