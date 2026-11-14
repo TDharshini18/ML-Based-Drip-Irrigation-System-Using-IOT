@@ -45,4 +45,5 @@ The dataset is `data/Project_datasheet_2019-2020.xlsx`. Columns beyond the first
 
 ## Acknowledgements
 
-Dataset originally hosted by the GCEK IoT Community: https://github.com/GCEKIoTCommunity/Irrigation-Dataset
+The Dataset originally hosted by the GCEK IoT Community: https://github.com/GCEKIoTCommunity/Irrigation-Dataset
+

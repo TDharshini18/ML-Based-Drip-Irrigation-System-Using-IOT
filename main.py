@@ -24,11 +24,10 @@ MODEL_DIR = BASE_DIR / "models"
 TARGET = "Irrigation(Y/N)"
 FEATURES = ["Soil Moisture", "Soil Temperature", "Temperature", "Humidity"]
 
-TEST_SIZE = 0.2
+TEST_SIZE = 0.20
 RANDOM_STATE = 42
 
-
-def load_data(path: Path = DATA_PATH) -> pd.DataFrame:
+def load_data(path) -> pd.DataFrame:
     """Load the datasheet, drop stray unnamed columns and coerce types."""
     df = pd.read_excel(path)
     df = df.loc[:, ~df.columns.str.contains(r"^Unnamed")]
@@ -49,8 +48,7 @@ def train(df: pd.DataFrame):
         y,
         test_size=TEST_SIZE,
         random_state=RANDOM_STATE,
-        stratify=y,
-    )
+        stratify=y)
 
     scaler = StandardScaler()
     X_train_scaled = scaler.fit_transform(X_train)
